@@ -1,8 +1,56 @@
 {
  "youtube_account": "291653",
  "episodes": [
-  {"n": 1, "status": "posted", "file": "videos/001-t-rex-never-met-stegosaurus.mp4", "video_id": "uo3bfFZIlMI", "posted": "2026-12-29", "title": "T. rex NEVER met a Stegosaurus 🤯 #shorts", "fact": "T. rex lived closer in time to us than to Stegosaurus"},
-  {"n": 2, "status": "ready", "file": "videos/002-velociraptor-was-an-angry-turkey.mp4", "title": "Velociraptor was basically an angry turkey 🦃 #shorts", "description": "Feathers, foot knives and a dinosaur sandwich. Class dismissed. 🎓🦕\n\nWhich dino should we do next?\n\n#dinosaurs #velociraptor #funfacts", "tags": ["dinosaurs", "velociraptor", "feathered dinosaurs", "dinosaur facts", "fun facts", "professor baked"], "fact": "Velociraptor was turkey-sized and had feathers; birds are dinosaurs", "sources": ["https://www.amnh.org/research/science-news/2007/velociraptor-had-feathers"]},
-  {"n": 3, "status": "ready", "file": "videos/003-why-t-rex-had-tiny-arms.mp4", "title": "Why T. rex had tiny arms (it's kinda sad) 🦖 #shorts", "description": "45 feet long, 3-foot arms, zero snacks. One scientist thinks it was a safety thing. Class dismissed. 🎓🦕\n\nWhich dino should we do next?\n\n#dinosaurs #trex #funfacts", "tags": ["dinosaurs", "t rex", "t rex arms", "dinosaur facts", "fun facts", "professor baked"], "fact": "T. rex arms were 3 ft long; Padian's idea that they shrank to avoid bites", "sources": ["https://news.berkeley.edu/2022/04/04/t-rexs-short-arms-may-have-lowered-risk-of-bites-during-feeding-frenzies"]}
+  {
+   "n": 1,
+   "status": "posted",
+   "file": "videos/001-t-rex-never-met-stegosaurus.mp4",
+   "video_id": "uo3bfFZIlMI",
+   "posted": "2026-12-29",
+   "title": "T. rex NEVER met a Stegosaurus 🤯 #shorts",
+   "fact": "T. rex lived closer in time to us than to Stegosaurus"
+  },
+  {
+   "n": 2,
+   "status": "posted",
+   "file": "videos/002-velociraptor-was-an-angry-turkey.mp4",
+   "title": "Velociraptor was basically an angry turkey 🦃 #shorts",
+   "description": "Feathers, foot knives and a dinosaur sandwich. Class dismissed. 🎓🦕\n\nWhich dino should we do next?\n\n#dinosaurs #velociraptor #funfacts",
+   "tags": [
+    "dinosaurs",
+    "velociraptor",
+    "feathered dinosaurs",
+    "dinosaur facts",
+    "fun facts",
+    "professor baked"
+   ],
+   "fact": "Velociraptor was turkey-sized and had feathers; birds are dinosaurs",
+   "sources": [
+    "https://www.amnh.org/research/science-news/2007/velociraptor-had-feathers"
+   ],
+   "posted": "2026-12-29",
+   "video_id": "TNmf1YaHlS8"
+  },
+  {
+   "n": 3,
+   "status": "posted",
+   "file": "videos/003-why-t-rex-had-tiny-arms.mp4",
+   "title": "Why T. rex had tiny arms (it's kinda sad) 🦖 #shorts",
+   "description": "45 feet long, 3-foot arms, zero snacks. One scientist thinks it was a safety thing. Class dismissed. 🎓🦕\n\nWhich dino should we do next?\n\n#dinosaurs #trex #funfacts",
+   "tags": [
+    "dinosaurs",
+    "t rex",
+    "t rex arms",
+    "dinosaur facts",
+    "fun facts",
+    "professor baked"
+   ],
+   "fact": "T. rex arms were 3 ft long; Padian's idea that they shrank to avoid bites",
+   "sources": [
+    "https://news.berkeley.edu/2022/04/04/t-rexs-short-arms-may-have-lowered-risk-of-bites-during-feeding-frenzies"
+   ],
+   "posted": "2026-12-29",
+   "video_id": "1gDdO27TRRE"
+  }
  ]
 }
