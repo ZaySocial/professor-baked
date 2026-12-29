@@ -18,6 +18,6 @@ Short vertical cartoon (1080x1920, 40-50 s). A very relaxed, red-eyed professor 
    Zooms: one `whoa` over the word, one `confused` over the "Wait" line.
 6. `python3 kit/build.py kit/episodes/NNN test t1 t2 ...` with 15-18 times, then LOOK at sheet.png. Fix overlaps, cropped titles, hidden faces, ugly shapes. Repeat until clean.
 7. `python3 kit/build.py kit/episodes/NNN film` (about a minute). Check: 1080x1920, h264+aac, right length, frames from the finished file look right, loudness -13 to -18 LUFS, under 60 s.
-8. Copy the mp4 to `videos/NNN-slug.mp4`, add it to queue.json with status "ready" and its sources. Do not commit sheet.png or the photo of anyone. Commit to main and push.
+8. Copy the mp4 to `videos/NNN-slug.mp4`, add it to queue.json with status "ready", its sources, a `tiktok_caption` (same style as the others, 4-5 hashtags) and `"tiktok": "waiting"`. A separate task posts it to TikTok once it is public on YouTube. Do not commit sheet.png or the photo of anyone. Commit to main and push.
 
 If an episode is not good enough, leave it out. A skipped day is better than a bad or wrong video.
