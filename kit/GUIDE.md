@@ -10,6 +10,7 @@ Short vertical cartoon (1080x1920, 40-50 s). A very relaxed, red-eyed professor 
 - Script shape (85-105 words): the most shocking line FIRST, spoken from the first second with a matching title > "Professor Baked here. So..." > fact > sillier consequence > Pip's correction > "Whoa." > payoff > "Wait... (confused non sequitur)" > "Class dismissed." Never open with the introduction.
 - Topics: prefer true "wait, what?" comparisons (time, distance, size, things that overlapped or didn't) over plain descriptions.
 - Pip: running character, a baby Triceratops in big glasses and half an eggshell, on the professor's shoulder in every episode. Pip has one short line, "Um, actually, Professor...", and is ALWAYS right: use it for a true, fact-checked detail or correction. Keep the scoreboard running (each episode's `fact` in queue.json ends with the score; continue from the last one). Pip is a student, so keep jokes about the professor's state away from Pip.
+- Dated episodes: if an episode in queue.json has `post_on`, post it on that date ahead of lower-numbered ready ones, and never before that date (take the next ready one instead).
 
 ## Steps for a new episode NNN
 1. Copy the shape of `kit/episodes/005/` into `kit/episodes/NNN/`.
